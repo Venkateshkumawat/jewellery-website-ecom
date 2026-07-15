@@ -1,0 +1,6 @@
+{
+  "name": "Aurevaa Jewels",
+  "description": "A complete, modern, and interactive luxury jewellery e-commerce prototype with an elegant modern Indian aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
